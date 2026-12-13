@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Meta>
+
+  <title>Inventory Presets</title>
+
+  <id>ringotya.elin.inventorypresets</id>
+
+  <author>ringotya</author>
+
+  <loadPriority>100</loadPriority>
+
+  <description>
+  インベントリの設定をいくつか保存しておけたら便利だなと思いました。
+  </description>
+
+</Meta>

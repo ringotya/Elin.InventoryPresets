@@ -1,0 +1,63 @@
+
+# ========================================
+# .NET build artifacts
+# ========================================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# ========================================
+# IDE and editor
+# ========================================
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VSCode local settings
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+
+# ========================================
+# Local environment
+# ========================================
+.env
+.env.*
+!.env.example
+*.local
+*.csproj.user
+
+# ========================================
+# NuGet
+# ========================================
+*.nupkg
+*.snupkg
+.nuget/packages/
+
+# ========================================
+# Game libraries
+# ========================================
+/lib/
+/libs/
+/BepInEx/
+/Elin_Data/
+/MonoBleedingEdge/
+
+# ========================================
+# Test results and logs
+# ========================================
+TestResults/
+*.log
+*.tmp
+
+# ========================================
+# Operating system
+# ========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
